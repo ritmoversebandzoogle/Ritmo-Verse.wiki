@@ -1,1 +1,3 @@
 RitmoVerse reimagines [**EDM Music Production**](https://ritmoverse.bandzoogle.com/) by blending AI-driven creativity with human artistry. Founded by Carlos Becerra, the project fuses Latin‑urban rhythms, pop melodies, and electronic soundscapes. Each track is crafted using advanced AI tools, resulting in genre-defying compositions that push the boundaries of electronic music.
+
+![](https://d10j3mvrs1suex.cloudfront.net/s:zglseed/v1/stock_photo/fc7d4ec7-ed9e-4fde-8248-3ed0d4d5fcc1/ai-midjourney-8db34981-ebb9-402d-83d3-a9e8bda4fbcb.png/!!/b%3AW1sicmVzaXplIiwxODAwXSxbIm1heCJdLFsid2UiXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJ6Z2xzZWVkIn0%3D.png)
